@@ -21,6 +21,10 @@ O Cacau e o nuCorre têm **conta de demonstração**, e o painel da automação 
 
 Na **Deskgraphics Consulting**, desenvolvo o sistema interno de gestão de alunos e empresas (Node.js, Express, Sequelize, PostgreSQL e React), integrado ao Moodle e ao Microsoft 365. O código é privado; a demo acima recria o painel com dados fictícios.
 
+## Como trabalho com IA
+
+Uso agentes de IA (Claude Code e Codex) no dia a dia, e isso aparece nos commits e nas pastas `.agents/` dos projetos. A divisão é clara: **eu** defino o problema, as regras de negócio e a arquitetura, reviso cada mudança e garanto os testes; **os agentes** aceleram a escrita do código. Criei até um kit próprio para os dois agentes passarem o trabalho um para o outro sem perder o contexto.
+
 ## Stack
 
 `JavaScript` `Node.js` `Express` `React` `Next.js` `PostgreSQL` `Prisma` `Sequelize` `Jest` `Vitest` `Git` `Python` `Power Automate` `Power BI` `Microsoft Graph`
